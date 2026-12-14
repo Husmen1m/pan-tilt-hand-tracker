@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Personal / unrelated local documents
+*.pdf
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
